@@ -1,0 +1,3 @@
+I can only answer facts about mutual fund schemes from official sources, and I can’t provide investment advice or fund recommendations.
+For guidance on how to evaluate funds yourself, see: {{educational_url}}
+Last updated from sources: {{source_date}}

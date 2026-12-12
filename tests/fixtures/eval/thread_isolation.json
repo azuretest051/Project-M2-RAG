@@ -1,0 +1,21 @@
+[
+  {
+    "id": "thread-isolation-basic",
+    "suite": "thread",
+    "threads": [
+      {
+        "title": "thread-a",
+        "query": "What is the expense ratio of HDFC Mid Cap Fund?",
+        "expect_contains": ["0.73%"],
+        "expect_citation_substr": "mid-cap"
+      },
+      {
+        "title": "thread-b",
+        "query": "What is the expense ratio of HDFC Small Cap Fund?",
+        "expect_contains": ["0.79%"],
+        "expect_citation_substr": "small-cap"
+      }
+    ],
+    "assert_no_cross_talk": true
+  }
+]

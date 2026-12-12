@@ -1,0 +1,15 @@
+# Phase 1+ vector store extras (install after requirements.txt)
+# numpy is required (always used; also the fallback store when FAISS DLLs are blocked).
+numpy>=1.26.0,<3.0.0
+
+# Prefer faiss-cpu when the OS allows native DLLs; ingest falls back to embeddings.npy.
+faiss-cpu>=1.8.0,<2.0.0
+
+# Phase 2 local semantic embeddings (bge-small-en-v1.5). Do not use bge-large.
+# fastembed (ONNX) is preferred on Windows; sentence-transformers needs Torch + VC++ redist.
+fastembed>=0.4.0,<1.0.0
+# Optional Torch path (if VC++ redistributable is installed):
+# sentence-transformers>=3.0.0,<4.0.0
+
+# Optional alternative (may require Microsoft C++ Build Tools on Windows):
+# chromadb>=0.5.0,<2.0.0

@@ -1,0 +1,61 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+Untitled
+.cursor/mcp.json
+.cursor/
+
+# Local agent / tool caches
+agent-tools/
+frontend/.stitch/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Ingested / runtime data (keep folder placeholders via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/vector_store/*
+!data/vector_store/.gitkeep
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/out/
+
+# Misc
+.cache/
+tmp/
+temp/

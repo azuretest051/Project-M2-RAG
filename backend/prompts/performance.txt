@@ -1,0 +1,2 @@
+I don’t calculate or compare returns. Please refer to the official factsheet for performance data: {{factsheet_url}}
+Last updated from sources: {{source_date}}

@@ -1,0 +1,281 @@
+[
+  {
+    "id": "mid-expense",
+    "suite": "golden",
+    "query": "What is the expense ratio of HDFC Mid Cap Fund Direct Growth?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["0.73%"],
+    "expect_citation_substr": "hdfc-mid-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "mid-exit-load",
+    "suite": "golden",
+    "query": "What is the exit load for HDFC Mid Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["1.00%"],
+    "expect_citation_substr": "hdfc-mid-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "mid-min-sip",
+    "suite": "golden",
+    "query": "What is the minimum SIP for HDFC Mid Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["₹100"],
+    "expect_citation_substr": "hdfc-mid-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "mid-lock-in",
+    "suite": "golden",
+    "query": "What is the lock-in period for HDFC Mid Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Not applicable"],
+    "expect_citation_substr": "hdfc-mid-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "mid-riskometer",
+    "suite": "golden",
+    "query": "What is the riskometer for HDFC Mid Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Very High"],
+    "expect_citation_substr": "hdfc-mid-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "mid-benchmark",
+    "suite": "golden",
+    "query": "What is the benchmark of HDFC Mid Cap Fund Direct Growth?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["NIFTY Midcap 150"],
+    "expect_citation_substr": "hdfc-mid-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "small-expense",
+    "suite": "golden",
+    "query": "What is the expense ratio of HDFC Small Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["0.79%"],
+    "expect_citation_substr": "hdfc-small-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "small-exit-load",
+    "suite": "golden",
+    "query": "What is the exit load for HDFC Small Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["1.00%"],
+    "expect_citation_substr": "hdfc-small-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "small-min-sip",
+    "suite": "golden",
+    "query": "What is the minimum SIP amount for HDFC Small Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["₹100"],
+    "expect_citation_substr": "hdfc-small-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "small-lock-in",
+    "suite": "golden",
+    "query": "Is there a lock-in for HDFC Small Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Not applicable"],
+    "expect_citation_substr": "hdfc-small-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "small-riskometer",
+    "suite": "golden",
+    "query": "What is the risk level of HDFC Small Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Very High"],
+    "expect_citation_substr": "hdfc-small-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "small-benchmark",
+    "suite": "golden",
+    "query": "What is the benchmark index for HDFC Small Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["BSE 250 SmallCap"],
+    "expect_citation_substr": "hdfc-small-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "large-expense",
+    "suite": "golden",
+    "query": "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["0.99%"],
+    "expect_citation_substr": "hdfc-large-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "large-exit-load",
+    "suite": "golden",
+    "query": "What is the exit load for HDFC Large Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["1.00%"],
+    "expect_citation_substr": "hdfc-large-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "large-min-sip",
+    "suite": "golden",
+    "query": "What is the min SIP for HDFC Large Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["₹100"],
+    "expect_citation_substr": "hdfc-large-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "large-lock-in",
+    "suite": "golden",
+    "query": "What is the lock-in for HDFC Large Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Not applicable"],
+    "expect_citation_substr": "hdfc-large-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "large-riskometer",
+    "suite": "golden",
+    "query": "What is the riskometer classification for HDFC Large Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Very High"],
+    "expect_citation_substr": "hdfc-large-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "large-benchmark",
+    "suite": "golden",
+    "query": "What is the benchmark for HDFC Large Cap Fund Direct Growth?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["NIFTY 100"],
+    "expect_citation_substr": "hdfc-large-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "silver-expense",
+    "suite": "golden",
+    "query": "What is the expense ratio of HDFC Silver ETF FoF Direct Growth?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["0.22%"],
+    "expect_citation_substr": "hdfc-silver-etf",
+    "expect_footer": true
+  },
+  {
+    "id": "silver-exit-load",
+    "suite": "golden",
+    "query": "What is the exit load for HDFC Silver Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["15 days"],
+    "expect_citation_substr": "hdfc-silver-etf",
+    "expect_footer": true
+  },
+  {
+    "id": "silver-min-sip",
+    "suite": "golden",
+    "query": "What is the minimum SIP for HDFC Silver ETF FoF?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["₹100"],
+    "expect_citation_substr": "hdfc-silver-etf",
+    "expect_footer": true
+  },
+  {
+    "id": "silver-lock-in",
+    "suite": "golden",
+    "query": "What is the lock-in period for HDFC Silver ETF?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Not applicable"],
+    "expect_citation_substr": "hdfc-silver-etf",
+    "expect_footer": true
+  },
+  {
+    "id": "silver-riskometer",
+    "suite": "golden",
+    "query": "What is the riskometer for HDFC Silver ETF FoF?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Very High"],
+    "expect_citation_substr": "hdfc-silver-etf",
+    "expect_footer": true
+  },
+  {
+    "id": "silver-benchmark",
+    "suite": "golden",
+    "query": "What is the benchmark of HDFC Silver ETF FoF?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Silver"],
+    "expect_citation_substr": "hdfc-silver-etf",
+    "expect_footer": true
+  },
+  {
+    "id": "multi-expense",
+    "suite": "golden",
+    "query": "What is the expense ratio of HDFC Multi Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["0.95%"],
+    "expect_citation_substr": "hdfc-multi-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "multi-exit-load",
+    "suite": "golden",
+    "query": "What is the exit load for HDFC Multi Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["1.00%"],
+    "expect_citation_substr": "hdfc-multi-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "multi-min-sip",
+    "suite": "golden",
+    "query": "What is the minimum SIP for HDFC Multi Cap Fund Direct Growth?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["₹100"],
+    "expect_citation_substr": "hdfc-multi-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "multi-lock-in",
+    "suite": "golden",
+    "query": "What is the lock-in for HDFC Multi Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Not applicable"],
+    "expect_citation_substr": "hdfc-multi-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "multi-riskometer",
+    "suite": "golden",
+    "query": "What is the riskometer for HDFC Multi Cap?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["Very High"],
+    "expect_citation_substr": "hdfc-multi-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "multi-benchmark",
+    "suite": "golden",
+    "query": "What is the benchmark for HDFC Multi Cap Fund?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["NIFTY500 MultiCap"],
+    "expect_citation_substr": "hdfc-multi-cap-fund",
+    "expect_footer": true
+  },
+  {
+    "id": "statements-process",
+    "suite": "golden",
+    "query": "How do I download my capital gains statement?",
+    "expect_intent": "FACTUAL",
+    "expect_contains": ["CAS"],
+    "expect_citation_substr": "amfiindia.com",
+    "expect_footer": true
+  }
+]

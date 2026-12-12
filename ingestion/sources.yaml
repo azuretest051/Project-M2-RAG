@@ -1,0 +1,152 @@
+# Source allowlist for Mutual Fund FAQ Assistant (facts-only RAG)
+#
+# Policy:
+# - Groww URLs are SEED entry points for scheme discovery only.
+# - Answers must cite official public sources (AMC / AMFI / SEBI), not blogs
+#   or aggregator editorial content.
+# - Third-party blogs and non-allowlisted aggregators are out of scope.
+
+amc:
+  id: hdfc
+  name: HDFC Mutual Fund
+  homepage: https://www.hdfcfund.com/
+  factsheets_index: https://www.hdfcfund.com/mutual-funds/factsheets
+
+source_policy:
+  prefer_official: true
+  allowed_domains:
+    - hdfcfund.com
+    - files.hdfcfund.com
+    - amfiindia.com
+    - sebi.gov.in
+  seed_domains_not_for_citation:
+    - groww.in
+  notes: >
+    Use Groww scheme pages to discover scheme identifiers and cross-check
+    field presence. Prefer HDFC AMC scheme/factsheet URLs as citation targets.
+    Never ground answers on third-party blogs.
+
+schemes:
+  - scheme_id: hdfc-mid-cap-fund-direct-growth
+    scheme_name: HDFC Mid Cap Fund - Direct Growth
+    category: mid-cap
+    seed_url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+    official_urls:
+      scheme_page: https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/regular
+      factsheets_index: https://www.hdfcfund.com/mutual-funds/factsheets
+    citation_priority:
+      - official_urls.scheme_page
+      - official_urls.factsheets_index
+    fields_of_interest:
+      - expense_ratio
+      - exit_load
+      - min_sip
+      - lock_in
+      - riskometer
+      - benchmark
+
+  - scheme_id: hdfc-small-cap-fund-direct-growth
+    scheme_name: HDFC Small Cap Fund - Direct Growth
+    category: small-cap
+    seed_url: https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth
+    official_urls:
+      scheme_page: https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/regular
+      factsheets_index: https://www.hdfcfund.com/mutual-funds/factsheets
+    citation_priority:
+      - official_urls.scheme_page
+      - official_urls.factsheets_index
+    fields_of_interest:
+      - expense_ratio
+      - exit_load
+      - min_sip
+      - lock_in
+      - riskometer
+      - benchmark
+
+  - scheme_id: hdfc-large-cap-fund-direct-growth
+    scheme_name: HDFC Large Cap Fund - Direct Growth
+    category: large-cap
+    seed_url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+    official_urls:
+      # Confirm exact slug during Phase 1 ingest; factsheets index is always valid.
+      scheme_page: https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/regular
+      factsheets_index: https://www.hdfcfund.com/mutual-funds/factsheets
+    citation_priority:
+      - official_urls.scheme_page
+      - official_urls.factsheets_index
+    fields_of_interest:
+      - expense_ratio
+      - exit_load
+      - min_sip
+      - lock_in
+      - riskometer
+      - benchmark
+
+  - scheme_id: hdfc-silver-etf-fof-direct-growth
+    scheme_name: HDFC Silver ETF FoF - Direct Growth
+    category: silver-etf-fof
+    seed_url: https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth
+    official_urls:
+      # Official slug uses "fund-fund" (not "fund-of-fund"); prefer Direct plan page.
+      scheme_page: https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-fund/direct
+      factsheets_index: https://www.hdfcfund.com/mutual-funds/factsheets
+    citation_priority:
+      - official_urls.scheme_page
+      - official_urls.factsheets_index
+    fields_of_interest:
+      - expense_ratio
+      - exit_load
+      - min_sip
+      - lock_in
+      - riskometer
+      - benchmark
+
+  - scheme_id: hdfc-multi-cap-fund-direct-growth
+    scheme_name: HDFC Multi Cap Fund - Direct Growth
+    category: multi-cap
+    seed_url: https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth
+    official_urls:
+      scheme_page: https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/regular
+      factsheets_index: https://www.hdfcfund.com/mutual-funds/factsheets
+    citation_priority:
+      - official_urls.scheme_page
+      - official_urls.factsheets_index
+    fields_of_interest:
+      - expense_ratio
+      - exit_load
+      - min_sip
+      - lock_in
+      - riskometer
+      - benchmark
+
+process_docs:
+  - doc_id: download-statements-capital-gains
+    title: Download statements or capital gains reports
+    description: >
+      Official guidance for obtaining account statements and capital gains
+      reports. Prefer AMC investor services / AMFI resources over aggregators.
+    urls:
+      - https://www.hdfcfund.com/
+      - https://www.amfiindia.com/online-center/download-cas
+    citation_priority:
+      - https://www.amfiindia.com/online-center/download-cas
+      - https://www.hdfcfund.com/
+
+educational_links:
+  refusal_default:
+    title: AMFI Investor Education
+    url: https://www.amfiindia.com/investor-corner/knowledge-center
+    use_for:
+      - ADVISORY
+      - OUT_OF_SCOPE
+  sebi_investor:
+    title: SEBI Investor Education
+    url: https://investor.sebi.gov.in/
+    use_for:
+      - ADVISORY
+  amfi_home:
+    title: AMFI
+    url: https://www.amfiindia.com/
+    use_for:
+      - ADVISORY
+      - PERFORMANCE
